@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>David CV & Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),url("Background.png") center/cover fixed;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+width:100%;
+padding:15px 5%;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+color:#111827;
+letter-spacing:1px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:10px;
+flex-wrap:wrap;
+}
+
+nav ul li a{
+text-decoration:none;
+padding:10px 15px;
+font-size:13px;
+font-weight:600;
+color:#374151;
+border-radius:8px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+background:#2563eb;
+color:white;
+}
+
+/* HOME */
+.container{
+max-width:1200px;
+margin:auto;
+padding:40px 20px;
+}
+
+#home{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.profile{
+width:170px;
+height:170px;
+border-radius:50%;
+border:6px solid white;
+object-fit:cover;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+transition:0.3s;
+}
+
+.profile:hover{
+transform:scale(1.05);
+}
+
+.card{
+margin-top:20px;
+background:rgba(255,255,255,0.92);
+color:#111827;
+padding:35px;
+border-radius:25px;
+max-width:650px;
+width:100%;
+text-align:center;
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+backdrop-filter:blur(10px);
+}
+
+.card h1{
+font-size:28px;
+margin-bottom:5px;
+}
+
+.card p{
+color:#6b7280;
+margin-bottom:10px;
+}
+
+.title{
+margin-top:15px;
+font-size:12px;
+font-weight:bold;
+letter-spacing:2px;
+color:#2563eb;
+text-transform:uppercase;
+}
+
+.desc{
+margin-top:12px;
+line-height:1.8;
+font-size:16px;
+color:#374151;
+}
+
+.social{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.social a{
+font-size:22px;
+color:#6b7280;
+transition:0.3s;
+}
+
+.social a:hover{
+color:#2563eb;
+transform:translateY(-5px);
+}
+
+/* SECTION */
+.section{
+display:none;
+background:rgba(255,255,255,0.94);
+padding:30px;
+border-radius:20px;
+color:#111827;
+margin-top:20px;
+animation:fade 0.5s;
+}
+
+.section h2{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+.section ul{
+padding-left:20px;
+line-height:2;
+}
+
+.footer{
+text-align:center;
+padding:25px;
+font-size:12px;
+color:#e5e7eb;
+}
+
+@media(max-width:768px){
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+.profile{
+width:130px;
+height:130px;
+}
+
+.card h1{
+font-size:22px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">IBYIMANIKORA DAVID</div>
+
+<ul>
+<li><a href="#" onclick="showPage('home')">HOME</a></li>
+<li><a href="#" onclick="showPage('about')">ABOUT</a></li>
+<li><a href="#" onclick="showPage('skills')">SKILLS</a></li>
+<li><a href="#" onclick="showPage('education')">EDUCATION</a></li>
+<li><a href="#" onclick="showPage('experience')">EXPERIENCE</a></li>
+<li><a href="#" onclick="showPage('contact')">CONTACT</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<div id="home">
+<img src="IMAGE2.jpg" class="profile">
+
+<div class="card">
+<h1>IBYIMANIKORA DAVID</h1>
+<p>Mobile Networking Assistant | Customer Service | SIM Registration</p>
+
+<hr style="margin:15px 0; border:0; border-top:1px solid #ddd;">
+
+<div class="title">Professional Profile</div>
+
+<p class="desc">
+Motivated and hardworking young professional with experience in mobile networking,
+SIM registration and customer support. Worked with MTN in trading activities and
+developed strong communication, teamwork and problem-solving skills.
+Able to use Microsoft Word, Excel, email systems and internet platforms.
+Always ready to learn new skills and grow professionally.
+</p>
+
+<div class="social">
+<a href="mailto:ibyimanikoradavid5@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+<a href="tel:+250788994050"><i class="fas fa-phone"></i></a>
+<a href="https://wa.me/250788994050" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="https://x.com/ibyimaniko62838?s=11" target="_blank"><i class="fab fa-x-twitter"></i></a>
+<a href="https://www.instagram.com/david_ibyimanikora?igsh=MnUxMzhvczFqZ24x&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/profile.php?id=100086328630200" target="_blank"><i class="fab fa-facebook"></i></a>
+<a href="https://telegram.org/dl" target="_blank"><i class="fab fa-telegram"></i></a>
+<a href="https://www.tiktok.com/@ibyimanikora7" target="_blank"><i class="fab fa-tiktok"></i></a>
+<a href="https://www.google.com/maps/search/Rwanda+Kigali+Kicukiro+Kabuga" target="_blank"><i class="fas fa-map-marker-alt"></i></a>
+</div>
+
+</div>
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+<h2>About Me</h2>
+<p style="line-height:2;">
+Name: IBYIMANIKORA DAVID<br>
+Date of Birth: 15 October 2005<br>
+Nationality: Rwandan<br>
+Address: Kigali, Kicukiro, Kabuga<br>
+Languages: English & Kinyarwanda
+</p>
+</div>
+
+<!-- SKILLS -->
+<div class="section" id="skills">
+<h2>Skills</h2>
+<ul>
+<li>SIM Registration</li>
+<li>Problem Solving</li>
+<li>Time Management</li>
+<li>Teamwork</li>
+<li>Customer Care</li>
+<li>Microsoft Word & Excel</li>
+<li>Email & Internet Use</li>
+<li>Mobile Apps & Websites</li>
+<li>Quick Learner</li>
+</ul>
+</div>
+
+<!-- EDUCATION -->
+<div class="section" id="education">
+<h2>Education</h2>
+<ul>
+<li>O Level - Vision Secondary School</li>
+<li>High School - College APACOPE</li>
+</ul>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="section" id="experience">
+<h2>Work Experience</h2>
+<ul>
+<li>Worked with MTN Company in trading services</li>
+<li>1 Year experience in SIM registration</li>
+<li>Customer interaction and communication support</li>
+<li>Mobile networking related services</li>
+</ul>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+<h2>Contact Information</h2>
+<ul>
+<li>Phone: +250788994050</li>
+<li>Email: ibyimanikoradavid5@gmail.com</li>
+<li>Location: Rwanda, Kigali, Kicukiro, Kabuga</li>
+</ul>
+</div>
+
+</div>
+
+<div class="footer">
+IBYIMANIKORA DAVID © 2026
+</div>
+
+<script>
+function showPage(id){
+
+document.getElementById("home").style.display="none";
+
+document.querySelectorAll(".section").forEach(sec=>{
+sec.style.display="none";
+});
+
+if(id==="home"){
+document.getElementById("home").style.display="flex";
+}else{
+document.getElementById(id).style.display="block";
+}
+}
+
+window.onload=function(){
+showPage("home");
+}
+</script>
+
+</body>
+</html>
